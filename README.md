@@ -111,7 +111,7 @@ O modelo resultante foi avaliado no conjunto de teste:
 | F1-score | 0.7665 |
 | Accuracy | 0.9993 |
 
-![Matriz de confusão do Random Forest otimizado](images/random_forest_otimizado.png)
+![Matriz de confusão do Random Forest otimizado](images/random_forest.png)
 
 Apesar da otimização, o modelo não superou o F1-score do Random Forest original no conjunto de teste. Isso demonstra que a busca por hiperparâmetros não garante melhorias em todas as métricas.
 
